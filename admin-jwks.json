@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "vprc-admin-key-1",
+      "n": "zPbZk1YBu-9jBho11gv4lGRnKCIP_8uPtrB-oy-6jSjUtM5EGEGe0r7LGIhc0k2rf4hM3TRgfIiwoS_Fmo4vVFJ5DT-JQ_GgRg18bYW3Z_QVbCYGDaq5TOjiM6sWgpVK9kYmArS2pMpzSesJHZsTx9feAxebf5QiXbN0s4aUzg4pAwaBQTynWzTw1VTSON_1g7NcixGXDO3j6fh9tIqgK3xyhQA6KV5H_TJP9or4Gvlln77jMuWWLnDGLfG3O14qBVZP2gE-hfSKJG0JpgSsjbZbNsUxLXA5LzepOmZ9ISXUqJja6FlnUgjXjC_cJYaL04nHatIiZ8-8B1w2dqt-hQ",
+      "e": "AQAB"
+    }
+  ]
+}
